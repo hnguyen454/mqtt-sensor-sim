@@ -1,0 +1,23 @@
+broker: localhost
+port: 1883
+base_topic: home/sensors
+
+sensors:
+  - device_id: livingroom-01
+    base_temp_c: 25.0
+    temp_amplitude_c: 4.0
+    base_humidity_pct: 60.0
+    interval_s: 5.0
+
+  - device_id: bedroom-01
+    base_temp_c: 23.0
+    temp_amplitude_c: 3.0
+    base_humidity_pct: 65.0
+    interval_s: 10.0
+
+  - device_id: garage-01
+    base_temp_c: 28.0
+    temp_amplitude_c: 8.0      # garage swings more
+    base_humidity_pct: 55.0
+    noise_sigma: 0.6
+    interval_s: 15.0
